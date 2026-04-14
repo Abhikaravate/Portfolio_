@@ -8,7 +8,7 @@ export const PERSONAL_INFO = {
   github: "https://github.com",
   linkedin: "https://linkedin.com",
   fiverr: "https://fiverr.com",
-  resume: "/resume.pdf"
+  resume: "/Abhijeet (4).pdf"
 };
 
 export const EDUCATION = [

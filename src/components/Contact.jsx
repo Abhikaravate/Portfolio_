@@ -50,11 +50,16 @@ export default function Contact() {
     // ── EmailJS send ──────────────────────────────────────────────────────────
     setStatus('loading');
     try {
-      await emailjs.sendForm(
+      await emailjs.send(
         EMAILJS_SERVICE_ID,
         EMAILJS_TEMPLATE_ID,
-        formRef.current,
-        { publicKey: EMAILJS_PUBLIC_KEY }
+        {
+          from_name: formData.from_name,
+          from_email: formData.from_email,
+          message: formData.message,
+          reply_to: formData.from_email,
+        },
+        EMAILJS_PUBLIC_KEY
       );
       setStatus('success');
       setFormData({ from_name: '', from_email: '', message: '' });

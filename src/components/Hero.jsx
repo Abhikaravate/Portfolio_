@@ -68,7 +68,7 @@ export default function Hero() {
           whileHover={{ y: -8, scale: 1.03 }} className="relative cursor-pointer mb-12">
           <div className="w-36 h-36 md:w-44 md:h-44 rounded-full overflow-hidden border-4"
             style={{ borderColor: 'var(--border-hover)', boxShadow: '0 4px 24px var(--shadow-md)' }}>
-            <img src="src/components/profile.jpg" alt={PERSONAL_INFO.name}
+            <img src="/profile.jpg" alt={PERSONAL_INFO.name}
               className="w-full h-full object-cover rounded-full"
               onError={(e) => { e.target.src = 'https://images.unsplash.com/photo-1623428187969-5da2dcea5ebf?q=80&w=600'; }} />
           </div>
